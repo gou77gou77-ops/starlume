@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlume Privacy Policy</title>
+<style>
+  :root { --bg:#0B1026; --card:#121a3a; --text:#e8ecf7; --muted:#9aa4c4; --gold:#F5C86B; --line:#26305a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  h1 { font-size:26px; margin:0; color:var(--gold); }
+  h2 { font-size:19px; margin:32px 0 8px; color:var(--gold); }
+  p, li { color:var(--text); }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--gold); }
+  ul { padding-left:20px; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  .lang button { background:var(--card); color:var(--text); border:1px solid var(--line);
+                 padding:6px 14px; border-radius:8px; cursor:pointer; font-size:14px; }
+  .lang button[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+  [data-lang] { display:none; }
+  [data-lang].active { display:block; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Starlume</h1>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en" aria-pressed="true">English</button>
+    <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+  </div>
+</header>
+
+<!-- ===================== ENGLISH ===================== -->
+<section data-lang="en" class="active" lang="en">
+<h1 style="font-size:22px;margin-top:24px;color:var(--text)">Privacy Policy</h1>
+<p class="muted">Effective date: December 12, 2026</p>
+
+<p>Starlume ("the app") is a star map app for Android developed by susuim ("we"). This policy explains what information the app uses, why, and what choices you have. The app has no user accounts and we do not run any server that receives your personal information.</p>
+
+<h2>1. Information the app uses</h2>
+<table>
+  <tr><th>Information</th><th>Why</th><th>Where it goes</th></tr>
+  <tr><td>Approximate location (only if you allow it), or a city you choose</td>
+      <td>To calculate where stars and planets are in your sky and to show tonight's viewing conditions</td>
+      <td>Stored on your device. Rounded coordinates are sent to the MET Norway weather service to get a cloud forecast (see section 3).</td></tr>
+  <tr><td>Camera (only in AR mode, only if you allow it)</td>
+      <td>To show the sky map over the live camera view</td>
+      <td>Processed on your device in real time. Images are never saved or sent anywhere.</td></tr>
+  <tr><td>Device sensors (compass, gyroscope, accelerometer)</td>
+      <td>To follow the direction your phone is pointing</td>
+      <td>Processed on your device only.</td></tr>
+  <tr><td>App settings and progress (night mode, city, language, ad frequency counters)</td>
+      <td>To remember your preferences</td>
+      <td>Stored on your device only. Deleted when you uninstall the app or clear its data.</td></tr>
+  <tr><td>Advertising ID, IP address, device and usage information</td>
+      <td>To show ads, which keep the app free</td>
+      <td>Collected by Google AdMob (see section 2).</td></tr>
+</table>
+<p>We do not collect your name, email address, contacts, photos or precise location. The app does not use any analytics or crash-reporting service.</p>
+
+<h2>2. Advertising (Google AdMob)</h2>
+<p>The app shows ads provided by Google AdMob. Google may collect and use your device's advertising ID, IP address and information about your interaction with ads to deliver, measure and, where permitted, personalize ads. Learn more in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+<ul>
+  <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent before personalized ads are shown. You can change your choice at any time in <strong>Settings &gt; Privacy options</strong>.</li>
+  <li>In US states with privacy laws, you can opt out of the sale or sharing of your information through the same privacy message.</li>
+  <li>On any Android device you can reset or delete your advertising ID in your device's Google settings (<em>Settings &gt; Google &gt; Ads</em> or <em>Settings &gt; Privacy &gt; Ads</em>, depending on the device).</li>
+</ul>
+
+<h2>3. Weather forecast (MET Norway)</h2>
+<p>To estimate cloud cover for tonight, the app sends your rounded coordinates (about 1 km precision) to the free weather API of the Norwegian Meteorological Institute (api.met.no). No other information about you is sent. Like any web server, it may record the IP address of the request. Forecasts are cached on your device to limit requests. Weather data © MET Norway, licensed under CC BY 4.0.</p>
+
+<h2>4. Data sharing</h2>
+<p>We do not sell your information and we do not share it with anyone other than the services described in sections 2 and 3. Information is encrypted in transit (HTTPS).</p>
+
+<h2>5. Data retention and deletion</h2>
+<p>Everything the app stores is kept on your device. Uninstalling the app or clearing its data in Android settings deletes it. For data collected by Google for advertising, see Google's policy linked above.</p>
+
+<h2>6. Permissions</h2>
+<ul>
+  <li><strong>Approximate location</strong> — optional. If you deny it, you can choose a city instead.</li>
+  <li><strong>Camera</strong> — optional, requested only when you open AR mode.</li>
+  <li><strong>Internet</strong> — for ads and the weather forecast.</li>
+</ul>
+<p>You can change permissions at any time in your device's settings. The app keeps working without location and camera access.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2>8. Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct or delete your personal information, or to object to its processing. Because we do not hold personal information on our own servers, most of these rights can be exercised directly on your device or through Google as described above. You can also contact us.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If we change this policy, we will update this page and the effective date above. Significant changes will be noted in the app's update notes.</p>
+
+<h2>10. Contact</h2>
+<p>Email: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+</section>
+
+<!-- ===================== KOREAN ===================== -->
+<section data-lang="ko" lang="ko">
+<h1 style="font-size:22px;margin-top:24px;color:var(--text)">개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 12일</p>
+
+<p>Starlume(이하 "앱")은 susuim(이하 "개발자")이 만든 Android용 별자리 지도 앱입니다. 이 방침은 앱이 어떤 정보를 왜 사용하는지, 그리고 이용자가 어떤 선택을 할 수 있는지 설명합니다. 앱에는 회원 가입이 없으며, 개발자는 이용자의 개인정보를 받는 서버를 운영하지 않습니다.</p>
+
+<h2>1. 앱이 사용하는 정보</h2>
+<table>
+  <tr><th>정보</th><th>사용 목적</th><th>저장·전송</th></tr>
+  <tr><td>대략적인 위치(허용한 경우에만) 또는 직접 고른 도시</td>
+      <td>내 하늘의 별·행성 위치 계산, 오늘 밤 관측 조건 표시</td>
+      <td>기기에만 저장합니다. 구름 예보를 받기 위해 반올림한 좌표를 MET Norway 날씨 서비스에 보냅니다(3항).</td></tr>
+  <tr><td>카메라(AR 모드에서, 허용한 경우에만)</td>
+      <td>카메라 화면 위에 별자리 지도를 겹쳐 보여 주기</td>
+      <td>기기 안에서 실시간으로만 처리하며, 이미지를 저장하거나 전송하지 않습니다.</td></tr>
+  <tr><td>기기 센서(나침반, 자이로스코프, 가속도계)</td>
+      <td>폰이 가리키는 방향 따라가기</td>
+      <td>기기 안에서만 처리합니다.</td></tr>
+  <tr><td>앱 설정과 기록(야간 모드, 도시, 언어, 광고 빈도 기록 등)</td>
+      <td>이용자 설정 기억</td>
+      <td>기기에만 저장하며, 앱을 삭제하거나 앱 데이터를 지우면 삭제됩니다.</td></tr>
+  <tr><td>광고 ID, IP 주소, 기기·이용 정보</td>
+      <td>앱을 무료로 운영하기 위한 광고 표시</td>
+      <td>Google AdMob이 수집합니다(2항).</td></tr>
+</table>
+<p>개발자는 이름, 이메일, 연락처, 사진, 정밀 위치를 수집하지 않습니다. 앱은 별도의 분석·오류 보고 서비스를 사용하지 않습니다.</p>
+
+<h2>2. 광고 (Google AdMob)</h2>
+<p>앱은 Google AdMob 광고를 표시합니다. Google은 광고 제공·측정 및 허용된 경우 맞춤 광고를 위해 기기의 광고 ID, IP 주소, 광고 이용 정보를 수집·이용할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">Google 서비스를 사용하는 사이트 또는 앱에서 Google이 정보를 사용하는 방법</a>과 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하세요.</p>
+<ul>
+  <li>유럽경제지역, 영국, 스위스에서는 맞춤 광고 전에 동의를 요청하며, <strong>설정 &gt; 개인정보 옵션</strong>에서 언제든 바꿀 수 있습니다.</li>
+  <li>개인정보 법이 있는 미국 주에서는 같은 개인정보 메시지로 정보 판매·공유를 거부할 수 있습니다.</li>
+  <li>모든 Android 기기에서 기기 설정(<em>설정 &gt; Google &gt; 광고</em> 또는 <em>설정 &gt; 개인정보 보호 &gt; 광고</em>, 기기마다 다름)으로 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+</ul>
+
+<h2>3. 날씨 예보 (MET Norway)</h2>
+<p>오늘 밤 구름 양을 계산하기 위해, 반올림한 좌표(약 1km 단위)를 노르웨이 기상청의 무료 날씨 API(api.met.no)로 보냅니다. 그 밖의 이용자 정보는 보내지 않습니다. 다른 웹 서버와 마찬가지로 요청의 IP 주소가 기록될 수 있습니다. 요청을 줄이기 위해 예보는 기기에 임시 저장합니다. 날씨 데이터 © MET Norway, CC BY 4.0.</p>
+
+<h2>4. 제3자 제공</h2>
+<p>개발자는 이용자 정보를 판매하지 않으며, 2항·3항의 서비스 외에는 제공하지 않습니다. 전송되는 정보는 HTTPS로 암호화됩니다.</p>
+
+<h2>5. 보관 기간과 삭제</h2>
+<p>앱이 저장하는 모든 정보는 이용자의 기기에만 보관됩니다. 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 삭제됩니다. Google이 광고를 위해 수집한 정보는 위 Google 방침을 따릅니다.</p>
+
+<h2>6. 권한</h2>
+<ul>
+  <li><strong>대략적인 위치</strong> — 선택. 거부하면 도시를 직접 고를 수 있습니다.</li>
+  <li><strong>카메라</strong> — 선택. AR 모드를 열 때만 요청합니다.</li>
+  <li><strong>인터넷</strong> — 광고와 날씨 예보에 사용합니다.</li>
+</ul>
+<p>권한은 기기 설정에서 언제든 바꿀 수 있으며, 위치·카메라 권한이 없어도 앱을 사용할 수 있습니다.</p>
+
+<h2>7. 아동</h2>
+<p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>8. 이용자의 권리</h2>
+<p>거주 지역에 따라 개인정보의 열람·정정·삭제 또는 처리 거부를 요청할 권리가 있습니다. 개발자는 자체 서버에 개인정보를 보관하지 않으므로, 대부분의 권리는 기기에서 직접 또는 위의 Google 설정으로 행사할 수 있습니다. 개발자에게 문의할 수도 있습니다.</p>
+
+<h2>9. 방침 변경</h2>
+<p>방침이 바뀌면 이 페이지와 위의 시행일을 갱신하며, 중요한 변경은 앱 업데이트 안내에 적습니다.</p>
+
+<h2>10. 문의</h2>
+<p>이메일: <a href="mailto:gou77gou77@gmail.com">gou77gou77@gmail.com</a></p>
+</section>
+</main>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function show(lang) {
+      document.querySelectorAll('[data-lang]').forEach(function (s) {
+        s.classList.toggle('active', s.getAttribute('data-lang') === lang);
+      });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-set') === lang ? 'true' : 'false');
+      });
+      document.documentElement.lang = lang;
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { show(b.getAttribute('data-set')); });
+    });
+    var initial = (location.hash === '#ko' || (navigator.language || '').toLowerCase().indexOf('ko') === 0) ? 'ko' : 'en';
+    if (location.hash === '#en') initial = 'en';
+    show(initial);
+  })();
+</script>
+</body>
+</html>
